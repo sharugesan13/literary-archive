@@ -159,3 +159,7 @@ literary-archive/
 ## 📜 License
 
 This project is open-source under the [MIT License](LICENSE).
+
+## Supabase Schema & RLS Setup
+- **Table:** `public.archival_items` (Qualified Dublin Core metadata + `dzi_url` / `image` IIIF tile endpoints)
+- **Security:** Row-Level Security enabled with `SELECT` and `INSERT` policies granted to `anon` and `authenticated` roles.
