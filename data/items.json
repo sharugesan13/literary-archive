@@ -1,0 +1,56 @@
+[
+  {
+    "id": "ms-001",
+    "title": "Ode to the Monsoons & Palm Groves",
+    "transliteratedTitle": "Kaar Kaala Paasuram",
+    "creator": "Classical Poet (attr. 17th Century)",
+    "era": "1680 CE",
+    "century": "17th Century",
+    "language": "Classical Tamil",
+    "medium": "Palm-leaf manuscript, incised ink",
+    "category": "Devotional Verse",
+    "holdingInstitution": "Eastern Heritage Trust Collection",
+    "rights": "Public Domain Mark 1.0",
+    "image": {
+      "type": "image",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/e/ec/Tamil_palm_leaf_manuscript.jpg"
+    },
+    "transcript": "Through the heavy veil of rain, the palms bow like worshippers on the sea terrace. The iron stylus records what the oral wind sang."
+  },
+  {
+    "id": "ms-002",
+    "title": "Chronicle of the Mountain Shrine",
+    "transliteratedTitle": "Giri Vihara Vamsaya",
+    "creator": "Ven. Kassapa Thero",
+    "era": "1745 CE",
+    "century": "18th Century",
+    "language": "Classical Sinhala",
+    "medium": "Talipot palm leaf, lacquered wood covers",
+    "category": "Historical Chronicle",
+    "holdingInstitution": "Ceylon Archive Special Collections",
+    "rights": "Public Domain Mark 1.0",
+    "image": {
+      "type": "image",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/5/52/Ola_leaf_manuscript_-_National_Museum_of_Colombo.jpg"
+    },
+    "transcript": "In the year of the quiet rains, thirty verses were inscribed to preserve the lineage of the sacred terrace."
+  },
+  {
+    "id": "ms-003",
+    "title": "Folk Ballad of the Salt Harvesters",
+    "transliteratedTitle": "Uppalam Paattu",
+    "creator": "Oral Tradition / Recorded Reciter",
+    "era": "1948 CE",
+    "century": "20th Century",
+    "language": "Tamil",
+    "medium": "Spoken Audio & Rag Paper Sheet",
+    "category": "Oral Folklore",
+    "holdingInstitution": "Regional Oral History Archive",
+    "rights": "CC BY-NC 4.0",
+    "image": {
+      "type": "image",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/8/87/Palm_leaf_manuscript_India.jpg"
+    },
+    "transcript": "White crystals like summer stars, beneath our blistered feet the tides whisper back."
+  }
+]
